@@ -1,0 +1,33 @@
+# Personal Expense Tracker Requirements
+
+This application uses only Python standard library modules, so no additional packages need to be installed.
+
+## Python Version
+- Python 3.6 or higher
+
+## Standard Library Modules Used
+- csv: For reading and writing CSV files
+- os: For file system operations
+- datetime: For date validation and parsing
+- typing: For type hints (List, Dict, Optional)
+
+## Installation
+No pip install required. Simply run:
+
+```bash
+python expense_tracker.py
+```
+
+## Optional Development Tools
+If you want to contribute or modify the code, you might want:
+
+- pytest (for testing): `pip install pytest`
+- flake8 (for linting): `pip install flake8`
+- black (for code formatting): `pip install black`
+
+## Platform Compatibility
+- Windows ✓
+- macOS ✓  
+- Linux ✓
+
+The application works on all platforms that support Python 3.6+.
